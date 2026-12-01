@@ -196,14 +196,14 @@ footer {
 }
 .blk-contact a { color: #2b5d8c; font-weight: bold; }   /* your brand color */
 .blk-contact .email-icon img {
-   height: 30px;
+   height: 45px;
    width: auto;
    display: block;
    margin: 0 auto;
    transition: opacity 0.15s;
 }
 .blk-contact p a {
-   font-size: 0.75rem;
+   font-size: 0.80rem;
 }
       
 /* FAQ */
