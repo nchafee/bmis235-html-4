@@ -1,15 +1,11 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: Bee Chafee's Personal Branding Pitch Decks
+**By:** Bee Chafee (nchafee)
+**Live site:** YOUR LIVE LINK
 
-**Name:** YOUR NAME
-**GU username:** YOUR-GU-USERNAME
+## My path
+Path 1 · By hand, and why I picked it.
 
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** (pages, menu, styles, the blocks you adapted…)
+**AI made:** nothing
+**I checked it by:** (how you tested that every page and link works)
